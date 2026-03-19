@@ -1,0 +1,8 @@
+{
+    "message": "Hello",
+    "name": "Kenneth",
+    "likes": [
+        "soccer"
+    ],
+    "favorite_color": "blue"
+}
